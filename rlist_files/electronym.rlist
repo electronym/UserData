@@ -1,0 +1,35 @@
+## RAIL
+
+
+# Acela
+CT AE NY/CT CT/RI
+MA AE RI/MA BosSou
+NY AE PennSta NY/CT
+RI AE CT/RI RI/MA
+
+# MBTA
+
+MA BluLn Won Bow
+MA REdLn SavHill Ale
+MA RedLnBra QuiCen Ale
+MA OraLn ForHil OakGro
+MA GreLnB BosCol GovCen
+MA GreLnC CleCir GovCen
+MA GreLnD NewCen UniSq
+MA GreLnE HeathSt MedTuf
+
+
+# Minneapolis
+
+MN BlueLine MSPTerminal2 HennepinAve
+
+# NYC MTA
+
+NY 1 72St SouFry
+NY 4 86St BowGre
+
+
+
+NY C 81StMusNH FulSt
+NY E JacHeiRooAve WTC
+NY L 8Ave BedAve
